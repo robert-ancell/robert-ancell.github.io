@@ -20,7 +20,7 @@
 {{/* Where to get it, when it is somewhere to be got. In front matter
      rather than in the body: it is a fact about the app, and every app
      page should put it in the same place. */}}
-{{- if or .Params.play .Params.appstore }}
+{{- if or .Params.play .Params.appstore .Params.snap }}
 <p class="app-store-badges">
   {{- with .Params.play }}
   {{/* Google's own artwork, served from here rather than from them: a
@@ -53,6 +53,14 @@
     <img src="/badges/app-store.svg" alt="Download on the App Store"
          width="149.58" height="50">
     {{- else }}On the App Store{{ end }}
+  </a>
+  {{- end }}
+  {{- with .Params.snap }}
+  <a href="{{ . }}" rel="noopener">
+    {{- if fileExists "static/badges/snap-store.svg" }}
+    <img src="/badges/snap-store.svg" alt="Get it from the Snap Store"
+         width="162.5" height="50">
+    {{- else }}On the Snap Store{{ end }}
   </a>
   {{- end }}
 </p>

@@ -22,7 +22,7 @@
 {{- $out := slice }}
 {{- $coming := slice }}
 {{- range .Pages }}
-  {{- if or .Params.play .Params.appstore }}
+  {{- if or .Params.play .Params.appstore .Params.snap }}
     {{- $out = $out | append . }}
   {{- else }}
     {{- $coming = $coming | append . }}

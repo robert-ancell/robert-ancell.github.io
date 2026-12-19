@@ -2,6 +2,7 @@
 title = 'FauxPi'
 summary = 'Raspberry Pi hardware simulator. Run Raspberry Pi software without a Raspberry Pi.'
 type = 'app'
+snap = 'https://snapcraft.io/fauxpi'
 +++
 
 **FauxPi runs Raspberry Pi software on your computer, without a Raspberry Pi.**
@@ -23,10 +24,9 @@ Use the same SD card image or Pico firmware you would use on the real board.
 - Watch the GPIO pins and the serial, I2C and SPI traffic
 - Add sensors and displays to the pins
 
-## Get it
+## Source code
 
-- [Snap Store](https://snapcraft.io/fauxpi) (Linux)
-- [Source code on GitHub](https://github.com/fauxpi/fauxpi)
+[FauxPi on GitHub](https://github.com/fauxpi/fauxpi)
 
 ## Support
 

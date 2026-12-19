@@ -3,6 +3,7 @@ title = 'Yellow Star'
 summary = 'A yellow star with 50 unique animations. Tap it and see what it does.'
 type = 'app'
 play = 'https://play.google.com/store/apps/details?id=ancell.robert.star'
+appstore = 'https://apps.apple.com/app/id6473776543'
 +++
 
 **A yellow star. Tap it and see what it does.**
